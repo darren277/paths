@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The server needs to know about both other projects -->
+    <ProjectReference Include="..\Shared\Shared.fsproj" />
+    <ProjectReference Include="..\Client\Client.fsproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Fable.Elmish" Version="4.3.0" />
+    <PackageReference Include="Giraffe" Version="6.2.0" />
+    <PackageReference Include="Bolero.Server" Version="0.24.39" />
+  </ItemGroup>
+</Project>
